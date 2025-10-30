@@ -1,0 +1,5 @@
+Name: ashi
+Roll Number: 20
+Age: 45
+Marks: [50]
+Email: ashim
